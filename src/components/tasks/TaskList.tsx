@@ -67,7 +67,7 @@ const TaskList: React.FC = () => {
         <h2 className="text-2xl font-bold text-[#2e4c1b]">My Tasks</h2>
         <button
           onClick={handleAddClick}
-          className="bg-violet-500 text-white px-4 py-2 rounded hover:bg-blue-600 transition"
+          className="bg-violet-500 text-white px-4 py-2 rounded hover:bg-violet-600 cursor-pointer transition"
         >
           Add New Task
         </button>
@@ -114,7 +114,7 @@ const TaskList: React.FC = () => {
           {error}
         </div>
       ) : filteredTasks.length === 0 ? (
-        <div className="text-center py-8 text-green-500">
+        <div className="text-center py-8 text-violet-500">
           {tasks.length === 0
             ? "You don't have any tasks yet. Click 'Add New Task' to get started."
             : "No tasks match your filters."}

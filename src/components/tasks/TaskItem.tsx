@@ -64,7 +64,7 @@ const TaskItem: React.FC<TaskItemProps> = ({ task }) => {
   }
 
   return (
-    <div className="border rounded-lg p-4 bg-[#3e701b] shadow-sm">
+    <div className="border rounded-lg p-4 bg-violet-600 shadow-sm">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="flex-1">
           <h3 className="text-lg font-semibold text-[#e4f7d0]">

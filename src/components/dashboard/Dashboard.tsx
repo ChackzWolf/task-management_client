@@ -20,7 +20,7 @@ const Dashboard: React.FC = () => {
     <div className="p-6">
       <h1 className="text-2xl font-bold mb-6 text-[#f3fce9]">Dashboard</h1>
       
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+      <div className="grid grid-cols-1 md:grid-cols-1 gap-6 mb-8">
         <div className="bg-violet-300 p-6 rounded-lg shadow-md">
           <h2 className="text-xl font-semibold mb-4 text-[#2e4c1b]">Task Summary</h2>
           <div className="flex justify-around">
@@ -36,9 +36,11 @@ const Dashboard: React.FC = () => {
               <p className="text-[#2e4c1b]">Pending</p>
               <p className="text-3xl font-bold text-yellow-600">{pendingTasks}</p>
             </div>
+                              <button onClick={logout} className='bg-violet-500 text-white px-4 py-2 rounded cursor-pointer hover:bg-violet-600 transition'> Logout </button>
+
           </div>
         </div>
-        <button onClick={logout}> Logout </button>
+
 
       </div>
       
