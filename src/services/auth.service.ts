@@ -24,10 +24,6 @@ export const register = async (userData: RegisterRequest): Promise<AuthResponse>
   }
 };
 
-export const logout = (): void => {
-  // Client-side logout only - the JWT will be removed from localStorage
-  // For server-side logout (if implementing refresh tokens), you would add an API call here
-};
 
 export const validateToken = async (): Promise<boolean> => {
   try {

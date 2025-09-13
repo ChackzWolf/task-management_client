@@ -10,7 +10,7 @@ export const apiRequest = async (
   endpoint: string,
   method: string = 'GET',
   data: any = null,
-  requiresAuth: boolean = true
+  requiresAuth: boolean = false
 ): Promise<any> => {
   const url = `${API_URL}${endpoint}`;
   const options: RequestOptions = {

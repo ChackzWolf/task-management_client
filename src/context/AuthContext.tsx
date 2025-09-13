@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import type { ReactNode } from "react"
 import type { User, AuthCredentials, RegisterRequest } from '../models/User';
-import { login, register, logout } from '../services/auth.service';
+import { login, register } from '../services/auth.service';
 
 interface AuthContextType {
   user: User | null;
@@ -15,7 +15,6 @@ interface AuthContextType {
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
-
 export const useAuth = () => {
   const context = useContext(AuthContext);
   if (context === undefined) {
@@ -77,10 +76,10 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
   };
 
   const handleLogout = () => {
-    logout();
     setUser(null);
     localStorage.removeItem('user');
     localStorage.removeItem('token');
+    window.location.href = "/"; 
   };
 
   const clearError = () => {
